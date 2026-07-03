@@ -47,4 +47,4 @@ AI Resume Reviewer is a Streamlit-based mini project that analyzes uploaded PDF 
 ### 1. Clone the repository
 ```bash
 git clone https://github.com/reddiminookeswari-sudo/AI_Resume_Reviewer1.git
-cd AI_Resume_Reviewer
+cd AI_Resume_Reviewer1
