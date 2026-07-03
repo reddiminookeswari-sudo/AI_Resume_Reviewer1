@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment file
+.env
+
+# Streamlit / editor
+.vscode/
+.streamlit/
+
+# OS files
+Thumbs.db
+.DS_Store
